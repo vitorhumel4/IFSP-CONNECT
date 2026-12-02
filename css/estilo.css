@@ -311,3 +311,44 @@ article {
 .destaque-item p {
     margin: 0;
 }
+
+.midia-bloco {
+    margin-bottom: 28px;
+    text-align: center;
+}
+
+.midia-bloco video,
+.midia-bloco audio {
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+.midia-bloco audio {
+    width: 100%;
+    max-width: 520px;
+}
+
+.midia-figura {
+    margin: 0 auto;
+    max-width: 520px;
+}
+
+.midia-figura img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    display: block;
+}
+
+.midia-figura figcaption {
+    margin-top: 8px;
+    font-size: 0.9rem;
+    color: #444444;
+}
+
+.redes-lista {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 15px;
+}
