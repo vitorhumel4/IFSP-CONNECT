@@ -1,3 +1,5 @@
+
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 
@@ -5,45 +7,117 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Eventos - IFSP Connect</title>
-    <link rel="icon" type="image/png" href="../imagens/logo-ifsp-connect.png">
-    <link rel="stylesheet" type="text/css" href="../css/estilo.css">
+    <link rel="icon" type="image/png" href="../imagens/IFSP_Logo.jpg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@800&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" type="text/css" href="../css/estilo.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@800&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="../css/estilo.css">
 </head>
 
 <body>
 
-    <header>
-        <section id="inicio">
-            <h1>
-                IFSP-CONNECT 
-                <br>
-                <img src="../imagens/logo-ifsp-connect.png" alt="Logo do IFSP" width="210" height="110" align="left">
-            </h1>
-            </section>
-    <nav>
-        <ul>
-            <li><a href="../index.html">Home</a></li>
-            <li><a href="../paginas/cursos.html">Cursos</a></li>
-            <li><a href="../paginas/eventos.html">Eventos</a></li>
-            <li><a href="../paginas/professores.html">Professores</a></li>
-            <li><a href="../paginas/projeto/projeto.html">Projeto Integrador</a></li>
-            <li><a href="../paginas/contato.html">Contato</a></li>
-            <li><a href="../paginas/multimidia.html" aria-current="page">Multimídia</a></li>
-            <li><a href="../paginas/cadastro.html">Cadastro</a></li>
+    <header id="inicio" class="cabecalho-flex">
+        <div class="topo-marca">
+            <img src="../imagens/logo-ifsp-connect.png" alt="Logo do IFSP Connect" width="210" height="110">
+            <h1 id="principal">IFSP-CONNECT</h1>
+        </div>
 
-        </ul>
-    </nav>
+        <nav aria-label="Navegação principal">
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../paginas/cursos.html">Cursos</a></li>
+                <li><a href="../paginas/eventos.html" aria-current="page">Eventos</a></li>
+                <li><a href="../paginas/professores.html">Professores</a></li>
+                <li><a href="../paginas/projeto/projeto.html">Projeto Integrador</a></li>
+                <li><a href="../paginas/contato.html">Contato</a></li>
+                <li><a href="../paginas/multimidia.html">Multimídia</a></li>
+                <li><a href="../paginas/cadastro.html">Cadastro</a></li>
+            </ul>
+        </nav>
     </header>
-    
+
+    <main>
+        <section id="eventos-principais">
+            <h2>Eventos Acadêmicos e Científicos</h2>
+            <p>Acompanhe os principais encontros de ciência, tecnologia, cultura e inovação ligados ao IFSP Campus Guarulhos.</p>
+
+            <div class="grade-cartoes">
+                <article class="card-evento destaque">
+                    <h3>EXATECCA</h3>
+                    <p><strong>Exposição Anual de Tecnologia, Educação, Cultura, Ciências e Arte</strong></p>
+                    <p>Mostra de projetos técnicos e de graduação, oficinas, palestras e atividades culturais no Campus Guarulhos.</p>
+                    <p><a href="https://revista.gru.ifsp.edu.br/exatecca/index" class="btn-noticia" target="_blank" rel="noopener noreferrer">Anais EXATECCA</a></p>
+                </article>
+
+                <article class="card-evento destaque">
+                    <h3>17º CONICT</h3>
+                    <p><strong>Congresso de Inovação, Ciência e Tecnologia do IFSP</strong></p>
+                    <p>Realizado de 24 a 26/11/2026 no IFSP Campus Guarulhos, com apresentações orais, projetos de inovação e palestras.</p>
+                    <p><a href="https://congressos.ifsp.edu.br/conict" class="btn-noticia" target="_blank" rel="noopener noreferrer">Portal CONICT</a></p>
+                </article>
+
+                <article class="card-evento">
+                    <h3>Mostras e Oficinas</h3>
+                    <p><strong>Integração Ensino, Pesquisa e Extensão</strong></p>
+                    <p>Espaço para troca de experiências entre estudantes, docentes e a comunidade externa de Guarulhos.</p>
+                    <p><a href="../paginas/contato.html" class="btn-noticia">Saiba mais</a></p>
+                </article>
+            </div>
+        </section>
+
+        <section id="sobre-eventos">
+            <h2>Sobre os Eventos</h2>
+
+            <article class="noticia">
+                <span class="noticia-data">Campus Guarulhos • ISSN 2764-8443</span>
+                <h3>EXATECCA — Exposição Anual</h3>
+                <p>Promove projetos desenvolvidos por alunos do Ensino Médio Técnico e da Graduação, abrangendo áreas como desenvolvimento web, automação, engenharia, jogos digitais e impacto social, com anais publicados na revista do campus.</p>
+            </article>
+
+            <article class="noticia">
+                <span class="noticia-data">24 a 26 de novembro de 2026 • IFSP Campus Guarulhos</span>
+                <h3>17º CONICT — Congresso Científico</h3>
+                <p>Reúne trabalhos científicos e projetos de inovação em diversas áreas — incluindo Engenharias e Ciências Exatas e da Terra — por meio de sessões de apresentação, minicursos e atividades de divulgação científica.</p>
+            </article>
+        </section>
+
+        <section id="cronograma-resumo">
+            <h2>Resumo dos Eventos</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Evento</th>
+                        <th>Foco Principal</th>
+                        <th>Local</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>EXATECCA</td>
+                        <td>Tecnologia, Educação, Cultura, Ciências e Arte (projetos estudantis)</td>
+                        <td>IFSP Campus Guarulhos</td>
+                    </tr>
+                    <tr>
+                        <td>17º CONICT</td>
+                        <td>Pesquisa científica, inovação e integração acadêmica (24 a 26/11/2026)</td>
+                        <td>IFSP Campus Guarulhos</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <button type="button">
+            <a href="#inicio" class="botao-topo">Topo do documento</a>
+        </button>
+    </main>
+
     <footer>
         <hr>
         <p>&copy; 2026 IFSP Connect - Projeto de Desenvolvimento Front-End</p>
         <p>Aluno: Vitor Humel Silva | Engenharia da Computação</p>
         <p>IFSP Campus Guarulhos</p>
     </footer>
-<button>
-    <a href="#inicio" class="botao-topo">Topo do documento</a>
-</button>
+
+</body>
+
+</html>
